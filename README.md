@@ -13,3 +13,23 @@ camera.Subject = player.transform;
 ```
 
 Selection is a pure function, `CameraShotVolume.Select(volumes, point, current, hysteresis)`, so it can be tested without physics.
+
+## Install
+
+In Unity open Window > Package Manager > + > Add package from git URL and enter the URL with the version tag:
+
+```text
+https://github.com/IT-Kamianets/3d-unity-fixed-camera.git#v<version>
+```
+
+or add it to `Packages/manifest.json` of the game (pin a tag, never a branch):
+
+```json
+{
+  "dependencies": {
+    "com.itkamianets.3d-unity-fixed-camera": "https://github.com/IT-Kamianets/3d-unity-fixed-camera.git#v0.1.0"
+  }
+}
+```
+
+The versions are the tags `v0.1.0`, `v0.2.0` and so on, listed on the [releases page](https://github.com/IT-Kamianets/3d-unity-fixed-camera/releases) with their changelog. Unity needs 6000.6 or newer.
