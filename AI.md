@@ -4,7 +4,7 @@
 survival-horror look): the camera sits at a fixed anchor and looks at the subject while it stands inside a shot
 volume. It is game-neutral: no story, puzzle or character code. Namespace `ITKamianets.Engine.FixedCamera`,
 assembly `ITKamianets.Engine.FixedCamera` (Runtime only). No dependencies, no Editor code, no tests yet.
-Unity 6000.6. Version in `package.json`.
+Unity 6000.7. Version in `package.json`.
 
 ## Public API by file
 
@@ -39,7 +39,7 @@ Unity 6000.6. Version in `package.json`.
 ## Verification honesty
 
 CI does not run Unity (no license): C# is not compiled and no tests run there. CI checks the changeset,
-`package.json`, the `.meta` pairs and the release step. Compile and test in Unity 6000.6 before opening a pull
+`package.json`, the `.meta` pairs and the release step. Compile and test in Unity 6000.7 before opening a pull
 request and say so in it.
 
 ## Releasing
